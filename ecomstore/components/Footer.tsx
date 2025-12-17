@@ -71,11 +71,11 @@ const Footer = () => {
           <div className="space-y-4">
             <h3 className="text-lg font-semibold text-foreground">Support</h3>
             <ul className="space-y-2">
-              <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Contact Us</a></li>
-              <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">FAQs</a></li>
-              <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Shipping Info</a></li>
-              <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Returns</a></li>
-              <li><a href="#" className="text-muted-foreground hover:text-primary transition-colors">Size Guide</a></li>
+              <li><a href="/FrPages?from=faq" className="text-muted-foreground hover:text-primary transition-colors">Contact Us</a></li>
+              <li><a href="/FrPages?from=faq" className="text-muted-foreground hover:text-primary transition-colors">FAQs</a></li>
+              <li><a href="/FrPages?from=shipping" className="text-muted-foreground hover:text-primary transition-colors">Shipping Info</a></li>
+              <li><a href="/FrPages?from=returns" className="text-muted-foreground hover:text-primary transition-colors">Returns</a></li>
+              <li><a href="/FrPages?from=faq" className="text-muted-foreground hover:text-primary transition-colors">Size Guide</a></li>
             </ul>
           </div>
 
@@ -100,9 +100,9 @@ const Footer = () => {
             © {year} ECOM. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="text-muted-foreground hover:text-primary text-sm transition-colors">Privacy Policy</a>
-            <a href="#" className="text-muted-foreground hover:text-primary text-sm transition-colors">Terms of Service</a>
-            <a href="#" className="text-muted-foreground hover:text-primary text-sm transition-colors">Cookie Policy</a>
+            <a href="/FrPages?from=privacy" className="text-muted-foreground hover:text-primary text-sm transition-colors">Privacy Policy</a>
+            <a href="/FrPages?from=terms" className="text-muted-foreground hover:text-primary text-sm transition-colors">Terms of Service</a>
+            <a href="/FrPages?from=cookies" className="text-muted-foreground hover:text-primary text-sm transition-colors">Cookie Policy</a>
           </div>
         </div>
       </div>
