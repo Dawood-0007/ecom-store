@@ -1,6 +1,12 @@
 "use client"
 
-import { Facebook, Twitter, Instagram, Youtube, Mail } from 'lucide-react';
+import {
+  FaFacebookF,
+  FaXTwitter,
+  FaInstagram,
+  FaYoutube,
+} from "react-icons/fa6";
+import { MdEmail } from "react-icons/md";
 import { useState, useEffect } from 'react';
 import { collection, getDocs } from 'firebase/firestore';
 import { database } from '@/firebaseConfig';
@@ -42,16 +48,16 @@ const Footer = () => {
             </p>
             <div className="flex space-x-4">
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                <Facebook className="w-5 h-5" />
+                <FaFacebookF className="w-5 h-5" />
               </a>
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                <Twitter className="w-5 h-5" />
+                <FaXTwitter className="w-5 h-5" />
               </a>
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                <Instagram className="w-5 h-5" />
+                <FaInstagram className="w-5 h-5" />
               </a>
               <a href="#" className="text-muted-foreground hover:text-primary transition-colors">
-                <Youtube className="w-5 h-5" />
+                <FaYoutube className="w-5 h-5" />
               </a>
             </div>
           </div>
@@ -89,7 +95,7 @@ const Footer = () => {
                 className="flex-1 bg-glass border border-glass rounded-l-lg px-4 py-2 text-foreground placeholder-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary"
               />
               <button className="bg-primary hover:bg-primary/90 text-primary-foreground px-4 py-2 rounded-r-lg transition-colors">
-                <Mail className="w-4 h-4" />
+                <MdEmail className="w-4 h-4" />
               </button>
             </div>
           </div>
